@@ -1,0 +1,11 @@
+Variable,Variable_Code,CUSUM_Stable,CUSUM_CrossingPoint,CUSUMSQ_Stable,CUSUMSQ_CrossingPoint,Overall_Stable
+GDP,gdp_constant_usd,False,0,True,,False
+GDP per capita,gdp_per_capita,False,0,False,1.0,False
+GDP growth rate,gdp_growth_rate,False,0,False,0.0,False
+Trade openness,trade_pct_gdp,False,0,False,0.0,False
+FDI,fdi_net_inflows_pct_gdp,False,3,False,10.0,False
+CO2 emissions,co2_emissions_kt,False,3,False,20.0,False
+CO2 per capita,co2_emissions_per_capita,False,2,True,,False
+Energy use per capita,energy_use_per_capita_kgoe,False,1,False,19.0,False
+Environmental Quality Index,EQI_Final,False,5,True,,False
+Renewable energy,renewable_energy_consumption_pct,False,2,True,,False

@@ -1,0 +1,8 @@
+System,Variable,Adjustment_Speed,Cointegration_Rank,Lag_Order,N_obs
+GDP-CO2-Energy System,gdp_per_capita,0.1816363811417207,3,4,33
+GDP-CO2-Energy System,co2_emissions_per_capita,-0.00013172679245898163,3,4,33
+GDP-CO2-Energy System,energy_use_per_capita_kgoe,-0.10281428361510572,3,4,33
+Growth-Environment System,gdp_per_capita,-0.01403948480266056,4,4,33
+Growth-Environment System,co2_emissions_per_capita,-0.0006518785926431783,4,4,33
+Growth-Environment System,renewable_energy_consumption_pct,-0.0003984296809518734,4,4,33
+Growth-Environment System,trade_pct_gdp,0.05479430591462027,4,4,33

@@ -1,0 +1,7 @@
+,gdp_per_capita,co2_emissions_per_capita,energy_use_per_capita_kgoe,trade_pct_gdp,renewable_energy_consumption_pct,urban_population_pct
+gdp_per_capita,0.0,0.0,0.0,0.0,0.0,1.0
+co2_emissions_per_capita,0.0,0.0,0.0,0.0,0.0,1.0
+energy_use_per_capita_kgoe,1.0,0.0,0.0,0.0,0.0,1.0
+trade_pct_gdp,1.0,0.0,0.0,0.0,0.0,1.0
+renewable_energy_consumption_pct,1.0,0.0,0.0,0.0,0.0,0.0
+urban_population_pct,1.0,0.0,0.0,0.0,0.0,0.0

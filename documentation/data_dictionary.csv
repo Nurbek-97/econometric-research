@@ -1,0 +1,72 @@
+Variable,Data_Source,Completeness_Pct,Missing_Values
+year,Calculated/Derived,100.0%,0
+country,Calculated/Derived,100.0%,0
+gdp_constant_usd,World Bank WDI,100.0%,0
+gdp_per_capita,World Bank WDI,100.0%,0
+gdp_growth_rate,World Bank WDI,100.0%,0
+gdp_per_capita_growth,World Bank WDI,97.1%,1
+population_total,World Bank WDI,100.0%,0
+urban_population_pct,World Bank WDI,100.0%,0
+population_growth_rate,World Bank WDI,97.1%,1
+gross_capital_formation_pct_gdp,World Bank WDI,100.0%,0
+gross_savings_pct_gdp,World Bank WDI,58.8%,14
+trade_pct_gdp,World Bank WDI,100.0%,0
+exports_pct_gdp,World Bank WDI,82.4%,6
+imports_pct_gdp,World Bank WDI,82.4%,6
+fdi_net_inflows_pct_gdp,World Bank WDI,97.1%,1
+domestic_credit_private_pct_gdp,World Bank WDI,35.3%,22
+broad_money_pct_gdp,World Bank WDI,35.3%,22
+industry_value_added_pct_gdp,World Bank WDI,97.1%,1
+agriculture_value_added_pct_gdp,World Bank WDI,97.1%,1
+services_value_added_pct_gdp,World Bank WDI,97.1%,1
+manufacturing_value_added_pct_gdp,World Bank WDI,44.1%,19
+unemployment_rate,World Bank WDI,97.1%,1
+co2_emissions_kt,Calculated/Derived,100.0%,0
+co2_emissions_per_capita,Calculated/Derived,97.1%,1
+ghg_total_kt_co2eq,Calculated/Derived,97.1%,1
+methane_emissions_kt_co2eq,Calculated/Derived,97.1%,1
+nitrous_oxide_kt_co2eq,Calculated/Derived,97.1%,1
+energy_use_per_capita_kgoe,World Bank WDI,100.0%,0
+fossil_fuel_energy_consumption_pct,World Bank WDI,91.2%,3
+renewable_energy_consumption_pct,World Bank WDI,100.0%,0
+renewable_electricity_output_pct,World Bank WDI,88.2%,4
+electricity_consumption_kwh_per_capita,World Bank WDI,91.2%,3
+forest_area_pct_land,World Bank WDI,94.1%,2
+agricultural_land_pct,World Bank WDI,94.1%,2
+arable_land_hectares_per_person,World Bank WDI,94.1%,2
+water_withdrawal_pct_renewable,World Bank WDI,85.3%,5
+water_stress_level,World Bank WDI,85.3%,5
+pm25_air_pollution_ugm3,World Bank WDI,85.3%,5
+total_natural_resources_rents_pct_gdp,World Bank WDI,88.2%,4
+coal_rents_pct_gdp,World Bank WDI,88.2%,4
+natural_gas_rents_pct_gdp,World Bank WDI,88.2%,4
+co2_emissions_mt_owid,Our World in Data,97.1%,1
+co2_per_capita_owid,Our World in Data,97.1%,1
+co2_growth_abs,Our World in Data,97.1%,1
+co2_growth_pct,Our World in Data,97.1%,1
+co2_per_gdp_owid,Our World in Data,91.2%,3
+co2_from_coal_mt,Our World in Data,97.1%,1
+co2_from_oil_mt,Our World in Data,97.1%,1
+co2_from_gas_mt,Our World in Data,97.1%,1
+co2_from_cement_mt,Our World in Data,97.1%,1
+co2_from_flaring_mt,Our World in Data,91.2%,3
+methane_emissions_mt_co2eq_owid,Our World in Data,97.1%,1
+nitrous_oxide_emissions_mt_co2eq_owid,Our World in Data,97.1%,1
+total_ghg_mt_co2eq_owid,Our World in Data,97.1%,1
+primary_energy_consumption_twh,Our World in Data,97.1%,1
+energy_per_capita_kwh_owid,Our World in Data,97.1%,1
+energy_per_gdp_kwh_owid,Our World in Data,91.2%,3
+co2_emissions_kt_owid,Our World in Data,97.1%,1
+ecological_footprint_gha_per_capita,Calculated/Derived,0.0%,34
+biocapacity_gha_per_capita,Calculated/Derived,0.0%,34
+ecological_deficit_or_reserve,Calculated/Derived,0.0%,34
+gdp_historical,Calculated/Derived,26.5%,25
+population_historical,Calculated/Derived,26.5%,25
+co2_historical_kt,Calculated/Derived,26.5%,25
+energy_historical_kgoe,Calculated/Derived,26.5%,25
+methane_owid_kt,Calculated/Derived,97.1%,1
+n2o_owid_kt,Calculated/Derived,97.1%,1
+ghg_owid_kt,Calculated/Derived,97.1%,1
+energy_intensity,Calculated/Derived,91.2%,3
+co2_intensity_kg_per_usd,Calculated/Derived,97.1%,1
+carbon_productivity,Calculated/Derived,97.1%,1

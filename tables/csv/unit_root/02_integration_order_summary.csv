@@ -1,0 +1,26 @@
+Variable,Label,Integration_Order,Level_Stationary_Tests,Diff_Stationary_Tests,Decision,Break_Year
+gdp_constant_usd,GDP (constant USD),I(1) or I(2),0,0,Inconclusive - may need second difference,2013.0
+gdp_per_capita,GDP per capita,I(1) or I(2),1,1,Inconclusive - may need second difference,2013.0
+population_total,Population,I(1) or I(2),0,0,Inconclusive - may need second difference,2013.0
+urban_population_pct,Urban population %,I(1) or I(2),1,0,Inconclusive - may need second difference,2003.0
+gross_capital_formation_pct_gdp,Investment % GDP,I(1) or I(2),1,1,Inconclusive - may need second difference,2013.0
+trade_pct_gdp,Trade openness,I(1) or I(2),1,2,Inconclusive - may need second difference,2013.0
+fdi_net_inflows_pct_gdp,FDI % GDP,I(1) or I(2),1,1,Inconclusive - may need second difference,2011.0
+co2_emissions_kt,CO2 emissions,I(1) or I(2),1,0,Inconclusive - may need second difference,2005.0
+co2_emissions_per_capita,CO2 per capita,I(1) or I(2),0,2,Inconclusive - may need second difference,2010.0
+ghg_total_kt_co2eq,Total GHG,I(1) or I(2),0,2,Inconclusive - may need second difference,2004.0
+methane_emissions_kt_co2eq,Methane,I(1) or I(2),1,1,Inconclusive - may need second difference,2005.0
+nitrous_oxide_kt_co2eq,N2O,I(1) or I(2),0,1,Inconclusive - may need second difference,2013.0
+energy_use_per_capita_kgoe,Energy use per capita,I(1) or I(2),0,2,Inconclusive - may need second difference,2007.0
+renewable_energy_consumption_pct,Renewable energy %,I(1) or I(2),1,2,Inconclusive - may need second difference,2003.0
+fossil_fuel_energy_consumption_pct,Fossil fuel %,I(1) or I(2),2,2,Inconclusive - may need second difference,2007.0
+pm25_air_pollution_ugm3,PM2.5,I(1) or I(2),1,2,Inconclusive - may need second difference,2010.0
+forest_area_pct_land,Forest area %,I(1) or I(2),0,2,Inconclusive - may need second difference,2007.0
+water_stress_level,Water stress,I(1) or I(2),2,1,Inconclusive - may need second difference,2007.0
+energy_intensity,Energy intensity,I(1) or I(2),0,1,Inconclusive - may need second difference,2007.0
+co2_intensity_kg_per_usd,CO2 intensity,I(1) or I(2),1,0,Inconclusive - may need second difference,2008.0
+carbon_productivity,Carbon productivity,I(1) or I(2),1,0,Inconclusive - may need second difference,2013.0
+EQI_Final,Environmental Quality Index,I(1) or I(2),0,2,Inconclusive - may need second difference,2008.0
+EDI,Environmental Degradation Index,I(1) or I(2),1,1,Inconclusive - may need second difference,2013.0
+GGI,Green Growth Index,I(1) or I(2),0,2,Inconclusive - may need second difference,2010.0
+SI,Sustainability Index,I(1) or I(2),1,1,Inconclusive - may need second difference,2009.0

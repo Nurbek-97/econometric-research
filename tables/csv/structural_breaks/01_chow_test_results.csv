@@ -1,0 +1,39 @@
+Variable,Variable_Code,Break_Year,Event,Chow_Statistic,P_value,Break_Detected,Significant
+GDP,gdp_constant_usd,2005,Andijan events,181.6411029939224,1.1102230246251565e-16,True,✓
+GDP,gdp_constant_usd,2008,Global Financial Crisis,192.35460723926525,1.1102230246251565e-16,True,✓
+GDP,gdp_constant_usd,2012,WTO accession,97.10024919255471,7.893685705084863e-14,True,✓
+GDP,gdp_constant_usd,2016,Presidential transition (Mirziyoyev),41.016406327647864,2.6099983285732264e-09,True,✓
+GDP per capita,gdp_per_capita,2005,Andijan events,261.76505400687347,1.1102230246251565e-16,True,✓
+GDP per capita,gdp_per_capita,2008,Global Financial Crisis,122.81410152617224,3.552713678800501e-15,True,✓
+GDP per capita,gdp_per_capita,2012,WTO accession,37.72306776637879,6.476774894181858e-09,True,✓
+GDP per capita,gdp_per_capita,2016,Presidential transition (Mirziyoyev),13.67867191644612,5.997680828861984e-05,True,✓
+GDP growth rate,gdp_growth_rate,2005,Andijan events,27.73931748091062,1.5099242101079824e-07,True,✓
+GDP growth rate,gdp_growth_rate,2008,Global Financial Crisis,26.723145145236966,2.166273592729695e-07,True,✓
+GDP growth rate,gdp_growth_rate,2012,WTO accession,18.381721243718005,6.148058519728217e-06,True,✓
+GDP growth rate,gdp_growth_rate,2016,Presidential transition (Mirziyoyev),10.330262671323885,0.00038616551216730244,True,✓
+Trade openness,trade_pct_gdp,2005,Andijan events,7.533787797561055,0.002232831151465109,True,✓
+Trade openness,trade_pct_gdp,2008,Global Financial Crisis,4.120123089270899,0.026242706836297813,True,✓
+Trade openness,trade_pct_gdp,2012,WTO accession,4.8033934850699955,0.015497963501051704,True,✓
+Trade openness,trade_pct_gdp,2016,Presidential transition (Mirziyoyev),5.103559088299623,0.012367292283382958,True,✓
+FDI,fdi_net_inflows_pct_gdp,2005,Andijan events,1.1006874445893702,0.34614005697853845,False,✗
+FDI,fdi_net_inflows_pct_gdp,2008,Global Financial Crisis,0.8030509458574924,0.45767235813564067,False,✗
+FDI,fdi_net_inflows_pct_gdp,2012,WTO accession,7.926588538731132,0.0017937809738992616,True,✓
+CO2 emissions,co2_emissions_kt,2005,Andijan events,4.365120462625557,0.021680327699709845,True,✓
+CO2 emissions,co2_emissions_kt,2008,Global Financial Crisis,6.9589905865386985,0.0032899045487274625,True,✓
+CO2 emissions,co2_emissions_kt,2012,WTO accession,7.151621134497473,0.0028859324517199747,True,✓
+CO2 emissions,co2_emissions_kt,2016,Presidential transition (Mirziyoyev),9.86917692884927,0.000508683563023693,True,✓
+CO2 per capita,co2_emissions_per_capita,2005,Andijan events,6.667052521204614,0.004147251902316573,True,✓
+CO2 per capita,co2_emissions_per_capita,2008,Global Financial Crisis,8.065275196886637,0.0016403889460799848,True,✓
+CO2 per capita,co2_emissions_per_capita,2012,WTO accession,4.276319913393954,0.02357676025041744,True,✓
+Energy use per capita,energy_use_per_capita_kgoe,2005,Andijan events,2.220722122386242,0.12606615353669104,False,✗
+Energy use per capita,energy_use_per_capita_kgoe,2008,Global Financial Crisis,4.060355119445329,0.027504519863048915,True,✓
+Energy use per capita,energy_use_per_capita_kgoe,2012,WTO accession,18.395619823592636,6.109789670971644e-06,True,✓
+Energy use per capita,energy_use_per_capita_kgoe,2016,Presidential transition (Mirziyoyev),13.35794784659074,7.09981273544491e-05,True,✓
+Environmental Quality Index,EQI_Final,2005,Andijan events,5.239834732828141,0.01117543549642841,True,✓
+Environmental Quality Index,EQI_Final,2008,Global Financial Crisis,2.6935811567512857,0.08397166210802309,False,✗
+Environmental Quality Index,EQI_Final,2012,WTO accession,2.3694383833026578,0.11081083829465743,False,✗
+Environmental Quality Index,EQI_Final,2016,Presidential transition (Mirziyoyev),2.676964356317739,0.08516351786425136,False,✗
+Renewable energy,renewable_energy_consumption_pct,2005,Andijan events,1.5157259759119823,0.23599557354857215,False,✗
+Renewable energy,renewable_energy_consumption_pct,2008,Global Financial Crisis,2.327399926191635,0.11491266500464714,False,✗
+Renewable energy,renewable_energy_consumption_pct,2012,WTO accession,9.315389237727794,0.0007131000952487199,True,✓
+Renewable energy,renewable_energy_consumption_pct,2016,Presidential transition (Mirziyoyev),10.711650819494068,0.0003086167289680919,True,✓

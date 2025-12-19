@@ -1,0 +1,53 @@
+Variable,Source
+gdp_constant_usd,World Bank WDI
+gdp_per_capita,World Bank WDI
+gdp_growth_rate,World Bank WDI
+gdp_per_capita_growth,World Bank WDI
+population_total,World Bank WDI
+urban_population_pct,World Bank WDI
+population_growth_rate,World Bank WDI
+gross_capital_formation_pct_gdp,World Bank WDI
+gross_savings_pct_gdp,World Bank WDI
+trade_pct_gdp,World Bank WDI
+exports_pct_gdp,World Bank WDI
+imports_pct_gdp,World Bank WDI
+fdi_net_inflows_pct_gdp,World Bank WDI
+domestic_credit_private_pct_gdp,World Bank WDI
+broad_money_pct_gdp,World Bank WDI
+industry_value_added_pct_gdp,World Bank WDI
+agriculture_value_added_pct_gdp,World Bank WDI
+services_value_added_pct_gdp,World Bank WDI
+manufacturing_value_added_pct_gdp,World Bank WDI
+unemployment_rate,World Bank WDI
+energy_use_per_capita_kgoe,World Bank WDI
+fossil_fuel_energy_consumption_pct,World Bank WDI
+renewable_energy_consumption_pct,World Bank WDI
+renewable_electricity_output_pct,World Bank WDI
+electricity_consumption_kwh_per_capita,World Bank WDI
+forest_area_pct_land,World Bank WDI
+agricultural_land_pct,World Bank WDI
+arable_land_hectares_per_person,World Bank WDI
+water_withdrawal_pct_renewable,World Bank WDI
+water_stress_level,World Bank WDI
+pm25_air_pollution_ugm3,World Bank WDI
+total_natural_resources_rents_pct_gdp,World Bank WDI
+coal_rents_pct_gdp,World Bank WDI
+natural_gas_rents_pct_gdp,World Bank WDI
+co2_emissions_mt_owid,Our World in Data
+co2_per_capita_owid,Our World in Data
+co2_growth_abs,Our World in Data
+co2_growth_pct,Our World in Data
+co2_per_gdp_owid,Our World in Data
+co2_from_coal_mt,Our World in Data
+co2_from_oil_mt,Our World in Data
+co2_from_gas_mt,Our World in Data
+co2_from_cement_mt,Our World in Data
+co2_from_flaring_mt,Our World in Data
+methane_emissions_mt_co2eq_owid,Our World in Data
+nitrous_oxide_emissions_mt_co2eq_owid,Our World in Data
+total_ghg_mt_co2eq_owid,Our World in Data
+primary_energy_consumption_twh,Our World in Data
+energy_per_capita_kwh_owid,Our World in Data
+energy_per_gdp_kwh_owid,Our World in Data
+co2_emissions_kt_owid,Our World in Data
+ecological_footprint,Global Footprint Network (manual)

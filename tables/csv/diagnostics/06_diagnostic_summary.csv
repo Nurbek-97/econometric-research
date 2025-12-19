@@ -1,0 +1,5 @@
+Model,Heteroskedasticity,Autocorrelation,Normality,Multicollinearity,Specification,Issues_Count,Quality,R_squared
+EKC Model,✓,✗,✓,✗,✓,2,Fair,0.9198503614287259
+Growth Model,✗,✗,✗,✗,✗,5,Poor,0.643137669597903
+Environmental Quality Model,✓,✗,✓,✗,✗,3,Poor,0.810992138466752
+Energy Demand Model,✓,✗,✗,✗,✗,4,Poor,0.7346356628640522

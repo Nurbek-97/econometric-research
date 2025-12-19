@@ -1,0 +1,13 @@
+Task,Model,R2_Train,R2_Test,RMSE_Test,MAE_Test,CV_R2_Mean,CV_R2_Std,Overfitting,Feature,Importance
+CO2 Emissions Prediction,,,,,,,,,gdp_per_capita,0.47543663987004137
+CO2 Emissions Prediction,,,,,,,,,energy_use_per_capita_kgoe,0.45381625266699765
+CO2 Emissions Prediction,,,,,,,,,trade_pct_gdp,0.003974205136150425
+CO2 Emissions Prediction,,,,,,,,,urban_population_pct,0.06320218449664658
+CO2 Emissions Prediction,,,,,,,,,renewable_energy_consumption_pct,0.003570717830163993
+GDP Growth Prediction,,,,,,,,,gross_capital_formation_pct_gdp,0.11074985730533493
+GDP Growth Prediction,,,,,,,,,trade_pct_gdp,0.05818883823893366
+GDP Growth Prediction,,,,,,,,,energy_use_per_capita_kgoe,0.7936071366903289
+GDP Growth Prediction,,,,,,,,,urban_population_pct,0.037454167765402516
+Energy Demand Prediction,,,,,,,,,gdp_per_capita,0.7371953873101774
+Energy Demand Prediction,,,,,,,,,urban_population_pct,0.14990708157577867
+Energy Demand Prediction,,,,,,,,,trade_pct_gdp,0.11289753111404394

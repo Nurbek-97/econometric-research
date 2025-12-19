@@ -1,0 +1,10 @@
+Pair,Var1,Var2,Scale,Window,Mean_Correlation,Std_Correlation,Min_Correlation,Max_Correlation
+GDP-CO2 Nexus,gdp_per_capita,co2_emissions_per_capita,Short-term (3-year),3,-0.011355239323073736,0.7651792147879618,-0.9986498977708161,0.9961438116268031
+GDP-CO2 Nexus,gdp_per_capita,co2_emissions_per_capita,Medium-term (5-year),5,-0.0960105413422465,0.729468303964804,-0.9742061337694244,0.9157935811690621
+GDP-CO2 Nexus,gdp_per_capita,co2_emissions_per_capita,Long-term (8-year),8,-0.30061619685787144,0.7155151492881924,-0.9464539371276176,0.8973878087572172
+GDP-Energy Nexus,gdp_per_capita,energy_use_per_capita_kgoe,Short-term (3-year),3,0.14890384908109422,0.8030464088255683,-0.9902953568696937,0.9999999983397322
+GDP-Energy Nexus,gdp_per_capita,energy_use_per_capita_kgoe,Medium-term (5-year),5,-0.008413968248874729,0.7593070441843763,-0.9636527409524467,0.9656870151860568
+GDP-Energy Nexus,gdp_per_capita,energy_use_per_capita_kgoe,Long-term (8-year),8,-0.1667445840067377,0.757533575855644,-0.9313683313502341,0.9737019760404191
+Energy-CO2 Link,energy_use_per_capita_kgoe,co2_emissions_per_capita,Short-term (3-year),3,0.5982131138151171,0.5850620967070213,-0.8749550696006951,0.9999894826740547
+Energy-CO2 Link,energy_use_per_capita_kgoe,co2_emissions_per_capita,Medium-term (5-year),5,0.6496736661096495,0.449187183333626,-0.7448257055265983,0.9944191914660429
+Energy-CO2 Link,energy_use_per_capita_kgoe,co2_emissions_per_capita,Long-term (8-year),8,0.7194319201261573,0.2482321085679114,0.0676617972185472,0.982258111390399

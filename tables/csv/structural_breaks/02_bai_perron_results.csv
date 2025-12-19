@@ -1,0 +1,11 @@
+Variable,Variable_Code,Optimal_Breaks,Break_Years,BIC_No_Break,BIC_With_Breaks
+GDP,gdp_constant_usd,1,[2006],1674.0968916758131,1582.5845340923875
+GDP per capita,gdp_per_capita,1,[2004],474.5775835496021,369.518444424632
+GDP growth rate,gdp_growth_rate,1,[1997],186.64163281262626,145.69688350968005
+Trade openness,trade_pct_gdp,1,[1997],322.13407124097864,273.1343817653737
+FDI,fdi_net_inflows_pct_gdp,1,[2007],73.05908356571311,60.182461807089425
+CO2 emissions,co2_emissions_kt,1,[2009],734.6647472999933,712.2689484937065
+CO2 per capita,co2_emissions_per_capita,1,[2009],25.495529057556908,6.711493735172252
+Energy use per capita,energy_use_per_capita_kgoe,1,[2014],435.99339462242193,399.6773427097579
+Environmental Quality Index,EQI_Final,1,[2020],206.27120655300033,198.4715903912954
+Renewable energy,renewable_energy_consumption_pct,1,[2020],30.183640284963573,2.2524517092076515

@@ -1,0 +1,71 @@
+Variable,Complete_Years,Missing_Years,Completeness_Pct,Data_Source
+ecological_footprint_gha_per_capita,0,34,0.0,Calculated/Derived
+biocapacity_gha_per_capita,0,34,0.0,Calculated/Derived
+ecological_deficit_or_reserve,0,34,0.0,Calculated/Derived
+gdp_historical,9,25,26.47058823529412,Calculated/Derived
+co2_historical_kt,9,25,26.47058823529412,Calculated/Derived
+population_historical,9,25,26.47058823529412,Calculated/Derived
+energy_historical_kgoe,9,25,26.47058823529412,Calculated/Derived
+broad_money_pct_gdp,12,22,35.294117647058826,World Bank WDI
+domestic_credit_private_pct_gdp,12,22,35.294117647058826,World Bank WDI
+manufacturing_value_added_pct_gdp,15,19,44.11764705882353,World Bank WDI
+gross_savings_pct_gdp,20,14,58.82352941176471,World Bank WDI
+imports_pct_gdp,28,6,82.35294117647058,World Bank WDI
+exports_pct_gdp,28,6,82.35294117647058,World Bank WDI
+water_stress_level,29,5,85.29411764705883,World Bank WDI
+water_withdrawal_pct_renewable,29,5,85.29411764705883,World Bank WDI
+pm25_air_pollution_ugm3,29,5,85.29411764705883,World Bank WDI
+total_natural_resources_rents_pct_gdp,30,4,88.23529411764706,World Bank WDI
+coal_rents_pct_gdp,30,4,88.23529411764706,World Bank WDI
+renewable_electricity_output_pct,30,4,88.23529411764706,World Bank WDI
+natural_gas_rents_pct_gdp,30,4,88.23529411764706,World Bank WDI
+energy_per_gdp_kwh_owid,31,3,91.17647058823529,Our World in Data
+co2_per_gdp_owid,31,3,91.17647058823529,Our World in Data
+co2_from_flaring_mt,31,3,91.17647058823529,Our World in Data
+fossil_fuel_energy_consumption_pct,31,3,91.17647058823529,World Bank WDI
+electricity_consumption_kwh_per_capita,31,3,91.17647058823529,World Bank WDI
+energy_intensity,31,3,91.17647058823529,Calculated/Derived
+arable_land_hectares_per_person,32,2,94.11764705882352,World Bank WDI
+forest_area_pct_land,32,2,94.11764705882352,World Bank WDI
+agricultural_land_pct,32,2,94.11764705882352,World Bank WDI
+services_value_added_pct_gdp,33,1,97.05882352941177,World Bank WDI
+industry_value_added_pct_gdp,33,1,97.05882352941177,World Bank WDI
+population_growth_rate,33,1,97.05882352941177,World Bank WDI
+gdp_per_capita_growth,33,1,97.05882352941177,World Bank WDI
+fdi_net_inflows_pct_gdp,33,1,97.05882352941177,World Bank WDI
+co2_from_coal_mt,33,1,97.05882352941177,Our World in Data
+co2_from_oil_mt,33,1,97.05882352941177,Our World in Data
+co2_per_capita_owid,33,1,97.05882352941177,Our World in Data
+co2_growth_abs,33,1,97.05882352941177,Our World in Data
+co2_emissions_mt_owid,33,1,97.05882352941177,Our World in Data
+co2_growth_pct,33,1,97.05882352941177,Our World in Data
+co2_from_gas_mt,33,1,97.05882352941177,Our World in Data
+primary_energy_consumption_twh,33,1,97.05882352941177,Our World in Data
+energy_per_capita_kwh_owid,33,1,97.05882352941177,Our World in Data
+nitrous_oxide_kt_co2eq,33,1,97.05882352941177,Calculated/Derived
+unemployment_rate,33,1,97.05882352941177,World Bank WDI
+co2_emissions_per_capita,33,1,97.05882352941177,Calculated/Derived
+ghg_total_kt_co2eq,33,1,97.05882352941177,Calculated/Derived
+methane_emissions_kt_co2eq,33,1,97.05882352941177,Calculated/Derived
+co2_from_cement_mt,33,1,97.05882352941177,Our World in Data
+methane_emissions_mt_co2eq_owid,33,1,97.05882352941177,Our World in Data
+total_ghg_mt_co2eq_owid,33,1,97.05882352941177,Our World in Data
+nitrous_oxide_emissions_mt_co2eq_owid,33,1,97.05882352941177,Our World in Data
+co2_emissions_kt_owid,33,1,97.05882352941177,Our World in Data
+n2o_owid_kt,33,1,97.05882352941177,Calculated/Derived
+methane_owid_kt,33,1,97.05882352941177,Calculated/Derived
+agriculture_value_added_pct_gdp,33,1,97.05882352941177,World Bank WDI
+ghg_owid_kt,33,1,97.05882352941177,Calculated/Derived
+co2_intensity_kg_per_usd,33,1,97.05882352941177,Calculated/Derived
+carbon_productivity,33,1,97.05882352941177,Calculated/Derived
+population_total,34,0,100.0,World Bank WDI
+urban_population_pct,34,0,100.0,World Bank WDI
+renewable_energy_consumption_pct,34,0,100.0,World Bank WDI
+co2_emissions_kt,34,0,100.0,Calculated/Derived
+energy_use_per_capita_kgoe,34,0,100.0,World Bank WDI
+gross_capital_formation_pct_gdp,34,0,100.0,World Bank WDI
+trade_pct_gdp,34,0,100.0,World Bank WDI
+year,34,0,100.0,Calculated/Derived
+gdp_constant_usd,34,0,100.0,World Bank WDI
+gdp_growth_rate,34,0,100.0,World Bank WDI
+gdp_per_capita,34,0,100.0,World Bank WDI

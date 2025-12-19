@@ -1,0 +1,9 @@
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Python cache (harmless but good practice)
+__pycache__/
+*.py[cod]

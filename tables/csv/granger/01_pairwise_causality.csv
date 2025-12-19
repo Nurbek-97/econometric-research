@@ -1,0 +1,16 @@
+Var1,Var2,Var2_to_Var1,Var1_to_Var2,Direction,F_stat_21,P_value_21,F_stat_12,P_value_12
+gdp_per_capita,co2_emissions_per_capita,False,False,No causality,0.84948610423981,0.36430234423898966,1.3559252761325307,0.253735135326495
+gdp_per_capita,energy_use_per_capita_kgoe,True,False,energy_use_per_capita_kgoe → gdp_per_capita,5.783972117242836,0.0225483295428807,0.4126309071723237,0.5255161271359244
+gdp_per_capita,trade_pct_gdp,True,False,trade_pct_gdp → gdp_per_capita,10.740542085969171,0.002651536826926698,0.2558496583830998,0.6166826425551806
+gdp_per_capita,renewable_energy_consumption_pct,True,False,renewable_energy_consumption_pct → gdp_per_capita,6.042656312972161,0.019957612919122073,1.4067968992834592,0.24489797464027216
+gdp_per_capita,urban_population_pct,True,True,Bidirectional,40.74930589699485,4.797816266009324e-07,12.770560715552211,0.0012139546302094247
+co2_emissions_per_capita,energy_use_per_capita_kgoe,False,False,No causality,2.0633595064554084,0.16157829890461703,0.15954648097797478,0.6925009823800623
+co2_emissions_per_capita,trade_pct_gdp,False,False,No causality,0.08479714190107143,0.7729714271864501,0.4008729740169784,0.5316004314173213
+co2_emissions_per_capita,renewable_energy_consumption_pct,False,False,No causality,0.30856262618210345,0.5828238011059628,0.3483510980944037,0.5596194821140406
+co2_emissions_per_capita,urban_population_pct,False,True,co2_emissions_per_capita → urban_population_pct,1.5289295208427187,0.2261942194416652,16.214690576217347,0.0003720195012701391
+energy_use_per_capita_kgoe,trade_pct_gdp,False,False,No causality,0.0006058272289178692,0.980526200522535,0.3490267006418965,0.5590895817117217
+energy_use_per_capita_kgoe,renewable_energy_consumption_pct,False,False,No causality,0.15467190023583857,0.6968911894376233,0.21001514181775602,0.650058040411247
+energy_use_per_capita_kgoe,urban_population_pct,False,True,energy_use_per_capita_kgoe → urban_population_pct,1.1236313271021854,0.29759796824712126,11.615035933977076,0.0018831008202154576
+trade_pct_gdp,renewable_energy_consumption_pct,False,False,No causality,1.6447105115793652,0.20950165933316084,0.8643505858671502,0.35994513233164716
+trade_pct_gdp,urban_population_pct,False,True,trade_pct_gdp → urban_population_pct,2.5127985633790315,0.12341129169227143,4.25212048118898,0.04795535051967323
+renewable_energy_consumption_pct,urban_population_pct,False,False,No causality,1.1487413803295148,0.29235961752623896,1.6768763883400302,0.20521778998711912

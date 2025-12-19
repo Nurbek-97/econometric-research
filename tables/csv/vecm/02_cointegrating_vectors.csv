@@ -1,0 +1,26 @@
+System,Vector,Variable,Coefficient
+GDP-CO2-Energy System,1,gdp_per_capita,0.9999999999999971
+GDP-CO2-Energy System,1,co2_emissions_per_capita,2.546533068066554e-14
+GDP-CO2-Energy System,1,energy_use_per_capita_kgoe,-9.702469430729412e-15
+GDP-CO2-Energy System,2,gdp_per_capita,8.003383331691114e-18
+GDP-CO2-Energy System,2,co2_emissions_per_capita,1.0
+GDP-CO2-Energy System,2,energy_use_per_capita_kgoe,1.6998468155601098e-17
+GDP-CO2-Energy System,3,gdp_per_capita,-3.08991381956266e-16
+GDP-CO2-Energy System,3,co2_emissions_per_capita,4.738698152347088e-15
+GDP-CO2-Energy System,3,energy_use_per_capita_kgoe,0.9999999999999987
+Growth-Environment System,1,gdp_per_capita,1.0000000000000016
+Growth-Environment System,1,co2_emissions_per_capita,-7.71671147827007e-13
+Growth-Environment System,1,renewable_energy_consumption_pct,-9.173629156600877e-14
+Growth-Environment System,1,trade_pct_gdp,2.9832864727683934e-14
+Growth-Environment System,2,gdp_per_capita,-2.5012359819692183e-20
+Growth-Environment System,2,co2_emissions_per_capita,1.0
+Growth-Environment System,2,renewable_energy_consumption_pct,-2.871030225310686e-16
+Growth-Environment System,2,trade_pct_gdp,6.643298381154819e-17
+Growth-Environment System,3,gdp_per_capita,1.248643862478587e-18
+Growth-Environment System,3,co2_emissions_per_capita,7.45713011335491e-18
+Growth-Environment System,3,renewable_energy_consumption_pct,1.0
+Growth-Environment System,3,trade_pct_gdp,4.911510118733467e-18
+Growth-Environment System,4,gdp_per_capita,-9.405479281868037e-18
+Growth-Environment System,4,co2_emissions_per_capita,3.38611026427098e-15
+Growth-Environment System,4,renewable_energy_consumption_pct,3.594975726508362e-15
+Growth-Environment System,4,trade_pct_gdp,1.0000000000000004
